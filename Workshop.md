@@ -8,5 +8,7 @@
 # We are sketching the workshop on AutoCAD
 * We are sketching it so that people can design their pieces on Inventor and we can upload them into the design
 # Process of Sketching The Workshop
-* We at first measured the entire area to get our dimensions of the workshop
-* Next we Listed all of the objects and measured them so that we could implement them into the sketch and be as specific as possible
+* First, we measured the entire area to get the dimensions of the workshop
+* Next, we Listed all of the objects and measured them, so that we could implement them into the sketch and be as specific as possible
+* After that, we marked the electrical outlets because we need to know where we can put the machines depending on power needed
+* Then, We got the Design of the Washer and put it into our sketch
