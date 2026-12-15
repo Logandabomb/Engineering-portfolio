@@ -4,6 +4,7 @@
 
 
 
-
 ## Design Sketching
-# we are sketching the workshop on AutoCAD
+# We are sketching the workshop on AutoCAD
+* We are sketching it so that people can design their pieces on Inventor and we can upload them into the design
+* 
