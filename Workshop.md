@@ -6,7 +6,7 @@
 
 ## Design Sketching
 # We are sketching the workshop on AutoCAD
-* We are sketching it so that people can design their pieces on Inventor and we can upload them into the design
+* We are sketching it so that people can design everyones pieces on Inventor and we can upload them into the design
 # Process of Sketching The Workshop
 * First, we measured the entire area to get the dimensions of the workshop
 * Next, we Listed all of the objects and measured them, so that we could implement them into the sketch and be as specific as possible
